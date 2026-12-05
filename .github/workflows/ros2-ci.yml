@@ -39,6 +39,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          submodules: recursive
 
       - name: Setup ROS2 Jazzy
         uses: ros-tooling/setup-ros@v0.7
