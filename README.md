@@ -55,13 +55,8 @@ quad-quad-bot/
 │   ├── cad/         # SolidWorks source files
 │   ├── slicer/      # 3D print slicer projects
 │   └── electrical/  # Wiring diagrams
-└── docs/            # Technical documentation (MkDocs)
+└── docs/            # Images and engineering notes (BOM, electrical architecture)
 ```
-
-<hr/>
-
-## Documentation
-Full technical documentation can be found [here](https://quad-quad-bot.andriibessarab.com/). It is currently in TODO state.
 
 <hr/>
 

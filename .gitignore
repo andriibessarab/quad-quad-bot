@@ -8,9 +8,6 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# --- Build Output ---
-site/
-
 # --- IDEs & OS ---
 .idea/
 .vscode/
