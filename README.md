@@ -53,9 +53,7 @@ quad-quad-bot/
 ├── ros2_ws/         # ROS 2 workspace — all software (nodes, controllers, bringup)
 ├── design/
 │   ├── cad/         # SolidWorks source files
-│   ├── slicer/      # 3D print slicer projects
-│   ├── electrical/  # Wiring diagrams
-│   └── bom.md       # Bill of materials
+│   └── slicer/      # 3D print slicer projects
 └── media/           # Images and demo GIFs
 ```
 
