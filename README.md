@@ -1,5 +1,5 @@
 <p>
-  <img src="docs/assets/images/logo_and_name.png" alt="logo" height="120"/>
+  <img src="media/logo_and_name.png" alt="logo" height="120"/>
 </p>
 <small>
   Custom desktop-size quadruped robot — from design and CAD to ROS 2 simulation and a physical build.
@@ -24,21 +24,21 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/images/current_cad_body.png" alt="CAD render" style="width:360px;height:240px;object-fit:cover;"/>
+      <img src="media/current_cad_body.png" alt="CAD render" style="width:360px;height:240px;object-fit:cover;"/>
       <br/><br/><b>CAD Model</b>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/images/gazebo_trot.gif" alt="Gazebo simulation" style="width:360px;height:240px;object-fit:cover;"/>
+      <img src="media/gazebo_trot.gif" alt="Gazebo simulation" style="width:360px;height:240px;object-fit:cover;"/>
       <br/><br/><b>Gazebo Trot</b>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/assets/images/physical.jpeg" alt="Physical robot" style="width:360px;height:240px;object-fit:cover;"/>
+      <img src="media/physical.jpeg" alt="Physical robot" style="width:360px;height:240px;object-fit:cover;"/>
       <br/><br/><b>Hardware <i>(WIP)</i></b>
     </td>
     <td align="center" width="50%">
-      <img src="docs/assets/images/crawl_walk_demo.gif" alt="Walk Demo" style="width:360px;height:240px;object-fit:cover;"/>
+      <img src="media/crawl_walk_demo.gif" alt="Walk Demo" style="width:360px;height:240px;object-fit:cover;"/>
       <br/><br/><b>Walk Demo</b>
     </td>
   </tr>
@@ -54,8 +54,9 @@ quad-quad-bot/
 ├── design/
 │   ├── cad/         # SolidWorks source files
 │   ├── slicer/      # 3D print slicer projects
-│   └── electrical/  # Wiring diagrams
-└── docs/            # Images and engineering notes (BOM, electrical architecture)
+│   ├── electrical/  # Wiring diagrams
+│   └── bom.md       # Bill of materials
+└── media/           # Images and demo GIFs
 ```
 
 <hr/>
